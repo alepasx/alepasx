@@ -1,5 +1,5 @@
 <a href="https://me.alepas.org">
-  <img src="assets/header.svg" alt="alepas — Linux Systems, Self-Hosting, Embedded &amp; C/C++, Cybersecurity" width="100%" />
+  <img src="assets/header.svg" alt="Alepas — Linux Systems, Self-Hosting, Embedded &amp; C/C++, Cybersecurity" width="100%" />
 </a>
 
 <p align="right">
